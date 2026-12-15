@@ -17,7 +17,7 @@ import (
 var schoolNumbers = []int{
 	250, 254, 261, 264, 269, 277, 282, 283, 284, 377, 378, 379, 381, 384,
 	386, 387, 388, 389, 392, 393, 397, 481, 493, 501, 503, 504,
-	506, 538, 539, 551, 585, 608, 654, 658, 162, 248, 223, 244,
+	506, 538, 539, 551, 585, 608, 654, 658, 162, 248, 223, 244, 221,
 }
 
 // Регэксп: число школ как отдельное число ( не внутри другого числа)
@@ -117,7 +117,7 @@ func main() {
 				Layout: HBox{},
 				Children: []Widget{
 					Label{Text: "Папка:"},
-					LineEdit{AssignTo: &folderEdit, ReadOnly: true},
+					LineEdit{AssignTo: &folderEdit, ReadOnly: false},
 					PushButton{
 						Text: "Выбрать...",
 						OnClicked: func() {
